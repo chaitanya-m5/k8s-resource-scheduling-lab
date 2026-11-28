@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local environment and secrets
+.env
+*.kubeconfig
+kubeconfig
+*.pem
+*.key
+
+# Local outputs
+*.log
+*.tmp
+*.swp
